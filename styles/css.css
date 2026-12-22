@@ -1,0 +1,30 @@
+header {
+width: 319px;
+margin-top: 74px;
+}
+
+header h1 {
+  margin: 0;
+  font-family: "Archivo";
+  font-weight: bold;
+  font-size: 36px;
+  line-height: 42px;
+
+  color: #FFFFFF;
+}
+
+header p {
+  color: #42D3FF;
+
+  font-size: 16px;
+  line-height: 26px;
+
+}
+
+#container main form {
+  min-height:300px ;
+  background-color: #FAFAFC;
+  margin-top: 38px;
+
+  border-radius: 8px;
+}
