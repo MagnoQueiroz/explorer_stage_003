@@ -26,8 +26,19 @@
         <p>O primeiro passo, é preencher esse formulário de inscrição.</p>
       </header>
 
-      <main>
-        <form action="" method="post"></form>
+      <main class="form-content">
+        <form>
+          <!-- agrupamento de campos -->
+          <fieldset>
+            <legend>Informações do Evento</legend>
+            <div class="input-wrapper">
+              <label for="titulo-evento"
+                >Título do Evento <span>(minimo 8 caracteres)</span></label
+              >
+              <input type="text" id="titulo-evento" name=""/>
+            </div>
+          </fieldset>
+        </form>
       </main>
     </div>
     <!-- #container -->
