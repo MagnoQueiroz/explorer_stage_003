@@ -1,7 +1,6 @@
 header {
   width: 319px;
   margin-top: 74px;
-  margin-left: 32px;
 }
 
 header h1 {
@@ -47,4 +46,32 @@ main.form-content form fieldset legend {
   border-bottom: 1px solid #e6e6f0;
   /* empurrar a borda para baixo em relação ao texto */
   padding-bottom: 16px;
+}
+
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-wrapper label {
+  font-family: "Poppins";
+  font-size: 14px;
+  line-height: 24px;
+  color: #4E4958;
+  display: flex;
+  align-items: center;
+
+}
+
+.input-wrapper label span {
+  font-size: 12px;
+  line-height: 20px;
+  color: #C1BCCC;
+  margin-left: 12px;
+}
+
+.input-wrapper input {
+  border-radius: 8px;
+  border: 1px solid #E6E6F0;
+
 }
