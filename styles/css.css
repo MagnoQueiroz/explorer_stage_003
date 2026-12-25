@@ -1,7 +1,3 @@
-#container {
-  width: 736px;
-  margin: 0 auto;
-}
 
 header {
   width: 319px;
@@ -35,11 +31,18 @@ main.form-content form {
   padding: 64px;
 
   border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+
 }
 
 main.form-content form fieldset {
   border: none;
 
+}
+
+.fieldset-wrapper {
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -77,7 +80,7 @@ main.form-content form fieldset legend {
 .input-wrapper label span {
   font-size: 12px;
   line-height: 20px;
-  color: #c1bccc;
+  color: #6c6a71;
   margin-left: 12px;
 }
 
@@ -93,7 +96,7 @@ main.form-content form fieldset legend {
 
   font-size: 16px;
   line-height: 26px;
-  color: #c1bccc;
+  color: #6c6a71;
 
   /* outline: none; */
   transition: 0.4s;
@@ -108,25 +111,45 @@ main.form-content form fieldset legend {
 
   font-size: 16px;
   line-height: 26px;
-  color: #c1bccc;
+  color: #6c6a71;
 
-  padding: 15px 24px;
+  padding: 4px 24px;
   resize: none;
 }
+
+.input-wrapper select {
+  font-family: "Poppins", sans-serif;
+  border-radius: 8px;
+  border: 1px solid #e6e6f0;
+  height: 56px;
+  padding: 15px 24px;
+  font-size: 16px;
+  line-height: 26px;
+  color: #6c6a71;
+
+  /* Remover a seta padrão do select */
+  appearance: none;
+  -webkit-appearance: none;
+
+  background-color: #fafafc;
+  background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8 10L12 14L16 10' stroke='%239C98A6' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 24px top 50%;
+
+  transition: .4s;
+
+}
+
+
+.input-wrapper select:hover {
+  border-color: #42d3ff;
+
+  background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8 10L12 14L16 10' stroke='%236a6771' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
 
 .input-wrapper input:hover,
 .input-wrapper textarea:hover {
   border-color: #42d3ff;
 }
 
-.input-wrapper input::placeholder,
-.input-wrapper textarea::placeholder {
-  color: #c1bccc;
-}
-
-/* input:invalid   {
-  border-color: red;
-}
-input:valid {
-  border-color: #42d3ff;
-} */

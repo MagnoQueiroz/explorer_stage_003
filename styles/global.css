@@ -3,6 +3,10 @@
   margin: 0;
   padding: 0;
 }
+#container {
+  width: 736px;
+  margin: 0 auto;
+}
 
 body {
   font-family: "Poppins", sans-serif;
@@ -18,4 +22,9 @@ body::before {
   top: 0;
   left: 0;
   z-index: -1;
+}
+
+.input-wrapper input::placeholder,
+.input-wrapper textarea::placeholder {
+  color: #c1bccc;
 }

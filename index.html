@@ -29,7 +29,7 @@
       <main class="form-content">
         <form>
           <!-- agrupamento de campos -->
-          <!-- adiconando div generica pq o fieldset não permite aplicar display flex diretamente quando se tem um legend, ele n o considera um filho direto do fieldset -->
+          <!-- adiconando div generica pq o fieldset não permite aplicar display flex diretamente quando se tem um legend, ele n o considera um filho direto do fieldset, por isso precisamos dessa div wrapper, para que possamos aplicar o display flex corretamente, para tirar o legend do lado do fieldset-->
           <fieldset>
             <div class="fieldset-wrapper">
               <legend>Informações do Evento</legend>
@@ -48,7 +48,7 @@
 
               <div class="input-wrapper">
                 <label for="link-evento"
-                  >Link do Evento <span>((comece com https://))</span></label
+                  >Link do Evento <span>(comece com https://)</span></label
                 >
                 <input
                   type="text"
@@ -61,10 +61,10 @@
 
               <div class="input-wrapper">
                 <label for="whatsapp-evento"
-                  >WhatsApp do Evento <span>((somente números))</span></label
+                  >WhatsApp do Evento <span>(somente números)</span></label
                 >
                 <input
-                  type="text"
+                  type="tel"
                   id="whatsapp-evento"
                   name=""
                   placeholder="Comece com o DDD"
@@ -74,34 +74,41 @@
 
               <div class="input-wrapper">
                 <label for="info-evento">Informações extras</label>
-                <!-- <input type="text" id="info-evento" name="" placeholder="Digite informações extras do evento" required/> -->
-
                 <textarea
                   name=""
                   id="info-evento"
                   placeholder="Informações extras do evento"
                   required
-                >
-                </textarea>
+                ></textarea>
               </div>
+
+              <div class="input-wrapper">
+                <label for="categoria-evento"
+                  >Categoria</label
+                >
+                <select id="categoria-evento" name="" required>
+                  <option value="" disabled selected>Tipo do evento</option>
+                  <optgroup label="Presenciais">
+                    <option value="conferencia">Conferência</option>
+                    <option value="workshop">Workshop</option>
+                    <option value="meetup">Meetup</option>
+                  </optgroup>
+                  <optgroup label="Online">
+                    <option value="webinar">Webinar</option>
+                    <option value="live">Live</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <div class="fieldset-wrapper">
+              <legend>Privacidade</legend>
             </div>
           </fieldset>
         </form>
       </main>
     </div>
-    <!-- #container -->
   </body>
-
-  <!-- campos de entrada do formulário -->
-  <!-- exemplo:
-  <label for="nome">Nome:</label>
-  <input type="text" id="nome" name="nome">
-
-  sao campos que inserem dados no formulário, como texto, números, datas, entre outros.
-
-
-  GET e POST são os métodos mais comuns para enviar dados de formulários. O método GET envia e recebe os dados na URL, enquanto o POST envia os dados no corpo da requisição.
-
-  O atributo "action" define para onde os dados do formulário serão enviados, enquanto o atributo "method" especifica o método HTTP a ser usado (GET ou POST).
-  -->
 </html>
