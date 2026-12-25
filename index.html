@@ -35,8 +35,34 @@
               <label for="titulo-evento"
                 >Título do Evento <span>(minimo 8 caracteres)</span></label
               >
-              <input type="text" id="titulo-evento" name=""/>
+              <input type="text" id="titulo-evento" name="" placeholder="Digite o título do evento" required/>
             </div>
+
+            <div class="input-wrapper">
+              <label for="link-evento"
+                >Link do Evento <span>((comece com https://))</span></label
+              >
+              <input type="text" id="link-evento" name="" placeholder="Digite o link do evento" required/>
+            </div>
+
+            <div class="input-wrapper">
+              <label for="whatsapp-evento"
+                >WhatsApp do Evento <span>((somente números))</span></label
+              >
+              <input type="text" id="whatsapp-evento" name="" placeholder="Comece com o DDD" required/>
+            </div>
+
+            <div class="input-wrapper">
+              <label for="info-evento"
+                >Informações extras</label
+              >
+              <!-- <input type="text" id="info-evento" name="" placeholder="Digite informações extras do evento" required/> -->
+               
+               <textarea name="" id="info-evento" placeholder="Informações extras do evento" required>
+
+               </textarea>
+            </div>
+
           </fieldset>
         </form>
       </main>

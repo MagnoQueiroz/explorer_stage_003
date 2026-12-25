@@ -1,3 +1,8 @@
+#container {
+  width: 736px;
+  margin: 0 auto;
+}
+
 header {
   width: 319px;
   margin-top: 74px;
@@ -9,6 +14,7 @@ header h1 {
   font-weight: bold;
   font-size: 36px;
   line-height: 42px;
+  margin-bottom: 24px;
 
   color: #ffffff;
 }
@@ -57,21 +63,61 @@ main.form-content form fieldset legend {
   font-family: "Poppins";
   font-size: 14px;
   line-height: 24px;
-  color: #4E4958;
-  display: flex;
-  align-items: center;
-
+  color: #4e4958;
+  margin-bottom: 8px;
+  margin-top: 24px;
 }
 
 .input-wrapper label span {
   font-size: 12px;
   line-height: 20px;
-  color: #C1BCCC;
+  color: #c1bccc;
   margin-left: 12px;
 }
 
 .input-wrapper input {
-  border-radius: 8px;
-  border: 1px solid #E6E6F0;
+  font-family: "Poppins", sans-serif;
+  background: #fafafc;
 
+  border-radius: 8px;
+  border: 1px solid #e6e6f0;
+
+  height: 56px;
+  padding: 0 24px;
+
+  font-size: 16px;
+  line-height: 26px;
+  color: #c1bccc;
+
+  /* outline: none; */
+  transition: 0.4s;
 }
+
+.input-wrapper textarea {
+  font-family: "Poppins", sans-serif;
+  background: #fafafc;
+  border-radius: 8px;
+  border: 1px solid #e6e6f0;
+  height: 168px;
+
+  font-size: 16px;
+  line-height: 26px;
+  color: #c1bccc;
+
+  padding: 15px 24px;
+  resize: none;
+}
+
+.input-wrapper input:hover,
+.input-wrapper textarea:hover {
+  border-color: #42d3ff;
+}
+
+.input-wrapper input::placeholder,
+.input-wrapper textarea::placeholder {
+  color: #c1bccc;
+}
+
+/* input:placeholder-shown   {
+  border-color: red;
+} */
