@@ -1,4 +1,3 @@
-
 header {
   width: 319px;
   margin-top: 74px;
@@ -34,18 +33,10 @@ main.form-content form {
   display: flex;
   flex-direction: column;
   gap: 48px;
-
 }
 
 main.form-content form fieldset {
   border: none;
-
-}
-
-.fieldset-wrapper {
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
 }
 
 main.form-content form fieldset legend {
@@ -61,11 +52,6 @@ main.form-content form fieldset legend {
   padding-bottom: 16px;
 }
 
-.input-wrapper {
-  display: flex;
-  flex-direction: column;
-}
-
 .input-wrapper label {
   font-family: "Poppins";
   font-size: 14px;
@@ -74,7 +60,6 @@ main.form-content form fieldset legend {
   margin-bottom: 8px;
   /* removido para aplicar o display flex */
   /* margin-top: 24px; */
-
 }
 
 .input-wrapper label span {
@@ -136,10 +121,8 @@ main.form-content form fieldset legend {
   background-repeat: no-repeat;
   background-position: right 24px top 50%;
 
-  transition: .4s;
-
+  transition: 0.4s;
 }
-
 
 .input-wrapper select:hover {
   border-color: #42d3ff;
@@ -147,9 +130,7 @@ main.form-content form fieldset legend {
   background-image: url("data:image/svg+xml,%3Csvg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M8 10L12 14L16 10' stroke='%236a6771' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
 
-
 .input-wrapper input:hover,
 .input-wrapper textarea:hover {
   border-color: #42d3ff;
 }
-
