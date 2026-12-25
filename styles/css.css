@@ -39,6 +39,10 @@ main.form-content form {
 
 main.form-content form fieldset {
   border: none;
+
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 main.form-content form fieldset legend {
@@ -65,7 +69,9 @@ main.form-content form fieldset legend {
   line-height: 24px;
   color: #4e4958;
   margin-bottom: 8px;
-  margin-top: 24px;
+  /* removido para aplicar o display flex */
+  /* margin-top: 24px; */
+
 }
 
 .input-wrapper label span {
@@ -118,6 +124,9 @@ main.form-content form fieldset legend {
   color: #c1bccc;
 }
 
-/* input:placeholder-shown   {
+/* input:invalid   {
   border-color: red;
+}
+input:valid {
+  border-color: #42d3ff;
 } */
