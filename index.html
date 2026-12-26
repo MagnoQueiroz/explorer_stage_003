@@ -43,6 +43,7 @@
                   name=""
                   placeholder="Digite o título do evento"
                   required
+                  minlength="8"
                 />
               </div>
 
@@ -56,6 +57,7 @@
                   name=""
                   placeholder="Digite o link do evento"
                   required
+                  pattern="https://.*"
                 />
               </div>
 
@@ -69,6 +71,7 @@
                   name=""
                   placeholder="Comece com o DDD"
                   required
+                  minlength="8"
                 />
               </div>
 
@@ -78,7 +81,6 @@
                   name=""
                   id="info-evento"
                   placeholder="Informações extras do evento"
-                  required
                 ></textarea>
               </div>
 

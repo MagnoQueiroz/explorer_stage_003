@@ -83,7 +83,8 @@ main.form-content form fieldset legend {
   line-height: 26px;
   color: #6c6a71;
 
-  /* outline: none; */
+  outline: none;
+
   transition: 0.4s;
 }
 
@@ -133,4 +134,15 @@ main.form-content form fieldset legend {
 .input-wrapper input:hover,
 .input-wrapper textarea:hover {
   border-color: #42d3ff;
+}
+
+.input-wrapper input:focus,
+.input-wrapper textarea:focus,select:focus {
+  border-color: #42d3ff;
+}
+
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid {
+  border: 1px solid #FF1010;
 }
