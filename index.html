@@ -85,9 +85,7 @@
               </div>
 
               <div class="input-wrapper">
-                <label for="categoria-evento"
-                  >Categoria</label
-                >
+                <label for="categoria-evento">Categoria</label>
                 <select id="categoria-evento" name="" required>
                   <option value="" disabled selected>Tipo do evento</option>
                   <optgroup label="Presenciais">
@@ -107,6 +105,56 @@
           <fieldset>
             <div class="fieldset-wrapper">
               <legend>Privacidade</legend>
+
+              <div class="input-wrapper">
+                <label for="email-evento"
+                  >E-mail do administrador
+                  <span>(digite um email válido)</span></label
+                >
+                <input
+                  type="email"
+                  id="email-evento"
+                  name=""
+                  placeholder="Digite o email do administrador"
+                  required
+                  minlength="6"
+                />
+              </div>
+              <div class="input-wrapper">
+                <label for="pass-evento"
+                  >Senha de acesso para os participantes
+                  <span>(mínimo 8 caracteres)</span></label
+                >
+                <input
+                  type="password"
+                  id="pass-evento"
+                  name=""
+                  placeholder="Digite uma senha para o evento"
+                  required
+                  minlength="8"
+                />
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <div class="fieldset-wrapper">
+              <legend>Dia e Hora</legend>
+
+              <div class="dateForhour">
+                <div class="input-wrapper">
+                  <label for="data-evento">Data</label>
+                  <input type="date" id="data-evento" required />
+                </div>
+                <div class="input-wrapper">
+                  <label for="inicio-evento">Das</label>
+                  <input type="time" id="inicio-evento" required />
+                </div>
+                <div class="input-wrapper">
+                  <label for="fim-evento">Ate</label>
+                  <input type="time" id="fim-evento" required />
+                </div>
+              </div>
             </div>
           </fieldset>
         </form>

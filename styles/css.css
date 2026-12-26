@@ -30,6 +30,7 @@ main.form-content form {
   padding: 64px;
 
   border-radius: 8px;
+
   display: flex;
   flex-direction: column;
   gap: 48px;
@@ -142,7 +143,18 @@ main.form-content form fieldset legend {
 }
 
 input:user-invalid,
-textarea:user-invalid,
-select:user-invalid {
+textarea:user-invalid{
   border: 1px solid #FF1010;
+}
+
+.dateForhour {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+}
+
+/* Estilizando o primeiro filho dentro de .dateForhour */
+.dateForhour > div:nth-child(1) {
+  width: 100%;
 }

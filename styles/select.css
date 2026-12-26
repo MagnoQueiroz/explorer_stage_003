@@ -1,0 +1,49 @@
+/* Ativa o modo customizável no select e na janela (picker) */
+.input-wrapper select,
+.input-wrapper select::picker(select) {
+  appearance: base-select;
+}
+
+/* Esconde a seta padrão do base-select para manter o seu SVG */
+.input-wrapper select::picker-icon {
+  display: none;
+}
+
+/* Estiliza a janela que abre */
+.input-wrapper select::picker(select) {
+  background-color: #fafafc;
+  border: 1px solid #e6e6f0;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  padding: 6px;
+  margin-top: 6px;
+}
+
+/* Estiliza os grupos (Presenciais / Online) */
+.input-wrapper select optgroup {
+  color: #32264d;
+  font-weight: 600;
+}
+
+/* Estiliza cada opção */
+.input-wrapper select option {
+  padding: 10px 14px;
+  border-radius: 6px;
+  color: #6c6a71;
+  transition: background-color 0.2s;
+}
+
+.input-wrapper select option:hover {
+  background-color: #e8f8ff;
+  color: #32264d;
+}
+
+.input-wrapper select option:checked {
+  background-color: #42d3ff;
+  color: #ffffff;
+}
+
+
+.input-wrapper select option::checkmark {
+  display: none;
+}
