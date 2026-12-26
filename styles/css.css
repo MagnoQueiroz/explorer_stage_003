@@ -126,6 +126,7 @@ main.form-content form fieldset legend {
   transition: 0.4s;
 }
 
+
 .input-wrapper select:hover {
   border-color: #42d3ff;
 
@@ -157,4 +158,7 @@ textarea:user-invalid {
 /* Estilizando o primeiro filho dentro de .dateForhour */
 .dateForhour > div:nth-child(1) {
   width: 100%;
+}
+.input-wrapper select > option:nth-child(1) {
+  display: none;
 }
