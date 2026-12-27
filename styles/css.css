@@ -126,7 +126,6 @@ main.form-content form fieldset legend {
   transition: 0.4s;
 }
 
-
 .input-wrapper select:hover {
   border-color: #42d3ff;
 
@@ -134,7 +133,8 @@ main.form-content form fieldset legend {
 }
 
 .input-wrapper input:hover,
-.input-wrapper textarea:hover, .input-wrapper select:hover{
+.input-wrapper textarea:hover,
+.input-wrapper select:hover {
   border-color: #42d3ff;
 }
 
@@ -142,11 +142,6 @@ main.form-content form fieldset legend {
 .input-wrapper textarea:focus,
 select:focus {
   outline: 2px solid #42d3ff;
-}
-
-input:user-invalid,
-textarea:user-invalid {
-  border: 1px solid #ff1010;
 }
 
 .dateForhour {
@@ -163,19 +158,18 @@ textarea:user-invalid {
   display: none;
 }
 
-
-.form-button  {
-  border-top: 1px solid #e6e6f0;
-  background-color: #F0F0F4;
+.form-button {
+  border-top: 1px solid #D6D6D6;
+  background-color: #f0f0f4;
   text-align: center;
-  padding: 24px;
+  padding: 40px 64px;
 
-  margin-bottom: 24px;
+  margin-bottom: 100px;
   border-radius: 0 0 8px 8px;
 }
 
 .form-button input {
-  background-color: #04D361;
+  background-color: #04d361;
   border: none;
   width: 100%;
   border-radius: 8px;
@@ -188,4 +182,9 @@ textarea:user-invalid {
   font-weight: 600;
 
   cursor: pointer;
+  transition: 0.4s;
+}
+
+.form-button input:hover {
+  background-color: #03b150;
 }

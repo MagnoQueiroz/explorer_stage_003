@@ -39,3 +39,8 @@ body::before {
 .input-wrapper textarea::placeholder {
   color: #6c6a71;
 }
+
+input:user-invalid,
+textarea:user-invalid {
+  border: 1px solid #ff1010;
+}
