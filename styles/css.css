@@ -29,7 +29,7 @@ main.form-content form {
   /* Espaçamento interno do formulário, ou seja, distancia do elemento até a borda*/
   padding: 64px;
 
-  border-radius: 8px;
+  border-radius: 8px 8px 0 0;
 
   display: flex;
   flex-direction: column;
@@ -155,10 +155,37 @@ textarea:user-invalid {
   gap: 20px;
 }
 
-/* Estilizando o primeiro filho dentro de .dateForhour */
+/* Estilizando o primeiro filho dentro de .dateForhour por meio do > */
 .dateForhour > div:nth-child(1) {
   width: 100%;
 }
 .input-wrapper select > option:nth-child(1) {
   display: none;
+}
+
+
+.form-button  {
+  border-top: 1px solid #e6e6f0;
+  background-color: #F0F0F4;
+  text-align: center;
+  padding: 24px;
+
+  margin-bottom: 24px;
+  border-radius: 0 0 8px 8px;
+}
+
+.form-button input {
+  background-color: #04D361;
+  border: none;
+  width: 100%;
+  border-radius: 8px;
+  padding: 15px 40px;
+
+  font-family: "Archivo";
+  font-size: 16px;
+  line-height: 26px;
+  color: #ffffff;
+  font-weight: 600;
+
+  cursor: pointer;
 }

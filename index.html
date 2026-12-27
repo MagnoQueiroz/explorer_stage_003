@@ -18,6 +18,7 @@
     <link rel="stylesheet" href="./styles/css.css" />
     <link rel="stylesheet" href="./styles/global.css" />
     <link rel="stylesheet" href="./styles/checkedbox.css" />
+    <link rel="stylesheet" href="./styles/select_custom.css" />
   </head>
 
   <body>
@@ -28,7 +29,7 @@
       </header>
 
       <main class="form-content">
-        <form>
+        <form id="form-evento">
           <!-- agrupamento de campos -->
           <!-- adiconando div generica pq o fieldset não permite aplicar display flex diretamente quando se tem um legend, ele n o considera um filho direto do fieldset, por isso precisamos dessa div wrapper, para que possamos aplicar o display flex corretamente, para tirar o legend do lado do fieldset-->
           <fieldset>
@@ -164,6 +165,9 @@
             </div>
           </fieldset>
         </form>
+          <div class="form-button">
+            <input form="form-evento" type="submit" value="Salvar evento" />
+          </div>
       </main>
     </div>
   </body>
