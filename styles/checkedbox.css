@@ -3,6 +3,7 @@
   align-items: center;
   gap: 16px;
 } */
+
 .checkbox-wrapper label {
   font-family: "Poppins";
   font-size: 14px;
@@ -14,9 +15,10 @@
   gap: 16px;
   cursor: pointer;
 }
-.checkbox-wrapper {
+
+/* .checkbox-wrapper {
   position: relative;
-}
+} */
 
 .checkbox-wrapper input {
   /* remove estilo padrão do checkbox */
@@ -30,9 +32,8 @@
 
   opacity: 0; */
 
-  /* -webkit-appearance: none; */
+  -webkit-appearance: none;
 }
-
 
 .checkbox-wrapper label::before {
   display: block;
